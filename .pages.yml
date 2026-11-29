@@ -297,6 +297,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - blockKey: type
@@ -470,6 +507,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - description: Optional. Overrides the title, description and image of the page in search results and link previews, without changing the page itself.
@@ -1078,6 +1152,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - blockKey: type
@@ -1302,7 +1413,6 @@ content:
   path: content/persons_statutes
   type: collection
   view:
-    layout: tree
     node:
       filename: _index.md
       hideDirs: nodes
@@ -1404,6 +1514,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - description: Optional. Overrides the title, description and image of the page in search results and link previews, without changing the page itself.
@@ -1736,6 +1883,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - blockKey: type
@@ -1871,7 +2055,6 @@ content:
   path: content/categories
   type: collection
   view:
-    layout: tree
     node:
       filename: _index.md
       hideDirs: nodes
@@ -2153,6 +2336,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - blockKey: type
@@ -2288,7 +2508,6 @@ content:
   path: content/tags
   type: collection
   view:
-    layout: tree
     node:
       filename: _index.md
       hideDirs: nodes
@@ -2802,6 +3021,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - description: Optional. Overrides the title, description and image of the page in search results and link previews, without changing the page itself.
@@ -2911,6 +3167,43 @@ content:
       media: false
       preserve:
       - hugo-shortcodes
+      snippets:
+      - label: Alert
+        source: '{{< alert text="" state="light" >}}'
+      - label: Alert block
+        source: '{{< alert-block state="light" >}}Contents{{< /alert-block >}}'
+      - label: Badge
+        source: '{{< badge text="" state="light" >}}'
+      - label: Link (new window)
+        source: '{{< blank_link text="" link="" >}}'
+      - label: Blockquote
+        source: '{{< blockquote quote="" title="" text="" src="" >}}'
+      - label: Dailymotion
+        source: '{{< dailymotion ID >}}'
+      - label: Button
+        source: '{{< button text="" url="" class="" blank=false >}}'
+      - label: Details
+        source: '{{< details name="" title="" summary="" >}}Contents{{< /details >}}'
+      - label: Image block
+        source: '{{< figure src="" alt="" legend="" credit="" screenshot=false >}}'
+      - label: Icon
+        source: '{{< icon icon="" >}}'
+      - label: Map
+        source: '{{< map markers="" >}}'
+      - label: QR code
+        source: '{{< qr text="" />}}'
+      - label: Language (span)
+        source: '{{< span_lang text="" lang="" >}}'
+      - label: Twitch
+        source: '{{< twitch ID >}}'
+      - label: Twitter / X
+        source: '{{< twitter id="" twitter="" >}}'
+      - label: Video
+        source: '{{< video mp4="" webm="" controls=true screenshot=false legend="" credit="" >}}'
+      - label: Vimeo
+        source: '{{< vimeo id="" class="" title="" >}}'
+      - label: Youtube
+        source: '{{< youtube id="" title="" class="" >}}'
     required: false
     type: rich-text
   - label: Position (importance)
@@ -2970,7 +3263,6 @@ content:
   subfolders: false
   type: collection
   view:
-    layout: tree
     node:
       filename: _index.md
       hideDirs: nodes
