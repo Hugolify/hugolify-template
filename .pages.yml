@@ -16868,7 +16868,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{primary}/_index.md'
+  filename: /{primary}/_index.md
   i18n:
     path:
       default: explicit
@@ -17020,7 +17020,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{year}/{month}/{year}-{month}-{day}-{primary}.md'
+  filename: /{year}/{month}/{year}-{month}-{day}-{primary}.md
   i18n:
     path:
       default: explicit
@@ -25224,7 +25224,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{primary}/_index.md'
+  filename: /{primary}/_index.md
   i18n:
     path:
       default: explicit
@@ -33430,7 +33430,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{primary}/_index.md'
+  filename: /{primary}/_index.md
   i18n:
     path:
       default: explicit
@@ -33809,7 +33809,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{year}/{primary}.md'
+  filename: /{year}/{primary}.md
   i18n:
     path:
       default: explicit
@@ -33986,7 +33986,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: '{year}/{month}/{year}-{month}-{day}-{primary}.md'
+  filename: /{year}/{month}/{year}-{month}-{day}-{primary}.md
   i18n:
     path:
       default: explicit
