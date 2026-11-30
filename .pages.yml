@@ -474,6 +474,8 @@ content:
       filename: _index.md
       hideDirs: nodes
 - description: All expertises
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
@@ -597,6 +599,8 @@ content:
   subfolders: false
   type: collection
 - description: All persons
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
@@ -1417,6 +1421,8 @@ content:
       filename: _index.md
       hideDirs: nodes
 - description: All news
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
@@ -2512,6 +2518,8 @@ content:
       filename: _index.md
       hideDirs: nodes
 - description: All projects
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
@@ -2896,6 +2904,8 @@ content:
     - date
     - title
 - description: All publications
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
@@ -3110,6 +3120,8 @@ content:
   path: content/publications
   type: collection
 - description: All services
+  exclude:
+  - _index.md
   fields:
   - default: false
     hidden: true
