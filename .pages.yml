@@ -469,10 +469,13 @@ content:
   path: content
   type: collection
   view:
+    fields:
+    - title
+    - draft
     layout: tree
     node:
       filename: _index.md
-      hideDirs: nodes
+      hideDirs: all
 - description: All expertises
   exclude:
   - _index.md
@@ -598,6 +601,10 @@ content:
   path: content/expertises
   subfolders: false
   type: collection
+  view:
+    fields:
+    - title
+    - draft
 - description: All persons
   exclude:
   - _index.md
@@ -1335,6 +1342,9 @@ content:
   subfolders: false
   type: collection
   view:
+    fields:
+    - title
+    - draft
     sort:
     - lastname
     - title
@@ -1417,6 +1427,9 @@ content:
   path: content/persons_statutes
   type: collection
   view:
+    fields:
+    - title
+    - draft
     node:
       filename: _index.md
       hideDirs: nodes
@@ -1609,6 +1622,9 @@ content:
   path: content/posts
   type: collection
   view:
+    fields:
+    - title
+    - draft
     sort:
     - title
 - description: All news categories
@@ -2061,6 +2077,9 @@ content:
   path: content/categories
   type: collection
   view:
+    fields:
+    - title
+    - draft
     node:
       filename: _index.md
       hideDirs: nodes
@@ -2514,6 +2533,9 @@ content:
   path: content/tags
   type: collection
   view:
+    fields:
+    - title
+    - draft
     node:
       filename: _index.md
       hideDirs: nodes
@@ -2900,6 +2922,9 @@ content:
   path: content/projects
   type: collection
   view:
+    fields:
+    - title
+    - draft
     sort:
     - date
     - title
@@ -3119,6 +3144,10 @@ content:
   name: publications
   path: content/publications
   type: collection
+  view:
+    fields:
+    - title
+    - draft
 - description: All services
   exclude:
   - _index.md
@@ -3275,6 +3304,9 @@ content:
   subfolders: false
   type: collection
   view:
+    fields:
+    - title
+    - draft
     sort:
     - weight
     - title
