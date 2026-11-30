@@ -4,6 +4,7 @@ imports:
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
   - path: github.com/hugolify/hugolify-theme-posts-authors/v2
   - path: github.com/hugolify/hugolify-theme-posts-categories/v2
+  - path: github.com/hugolify/hugolify-theme-posts-expertises/v2
   - path: github.com/hugolify/hugolify-theme-posts-tags/v2
   - path: github.com/hugolify/hugolify-theme-posts/v2
   - path: github.com/hugolify/hugolify-theme-persons-statutes/v2

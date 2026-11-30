@@ -6,6 +6,9 @@ admin:
     default_locale: fr
     locales: "[fr,en]"
 
-  collections: 
+  collections:
+    # Pages CMS cannot filter entries on isPage or isIndex yet, so the pages
+    # tree also lists the section indexes, with the fields of a page. Edit them
+    # here instead, with the fields of an index.
     indexes:
-      enable: false
+      enable: true

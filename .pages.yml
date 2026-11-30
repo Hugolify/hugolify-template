@@ -1,5 +1,8 @@
+
 settings:
   hide: true
+  content:
+    merge: true
 
 media:
   - name: images
@@ -442,7 +445,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -466,6 +469,411 @@ content:
   icon: File01
   label: Pages
   name: pages
+  path: content
+  type: collection
+  view:
+    fields:
+    - title
+    - draft
+    layout: tree
+    node:
+      filename: _index.md
+      hideDirs: all
+- description: All index pages
+  fields:
+  - default: true
+    hidden: true
+    label: is index
+    name: noname
+    required: false
+    type: boolean
+  - default: true
+    label: Draft
+    name: draft
+    required: false
+    type: boolean
+  - description: Displayed in tabs, search results, and in SMS/Messages/Social networks preview
+    label: Page title
+    name: title
+    required: true
+    type: string
+  - description: Displayed in tabs, search results, and in SMS/Messages/Social networks preview
+    label: Description
+    name: description
+    required: false
+    type: text
+  - description: Displayed in search results, and in SMS/Messages/Social networks preview
+    fields:
+    - description: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+      label: Image
+      name: src
+      options:
+        media: images
+      required: false
+      type: image
+    - description: For an image that conveys information (leave blank if decorative image)
+      label: Text alternative
+      name: alt
+      required: false
+      type: string
+    label: Featured image
+    name: image
+    required: false
+    type: object
+  - fields:
+    - label: Surtitle
+      name: surtitle
+      required: false
+      type: string
+    - label: Title
+      name: title
+      required: false
+      type: string
+    - label: Text
+      name: text
+      options:
+        media: false
+        preserve:
+        - hugo-shortcodes
+      required: false
+      type: rich-text
+    - fields:
+      - label: Text
+        name: text
+        required: false
+        type: string
+      - description: Absolute URL (e.g. https://www.example.com)
+        label: URL
+        name: url
+        required: false
+        type: string
+      - description: Enter code lang (e.g. fr) if different of the current page language
+        label: Language
+        name: lang
+        required: false
+        type: string
+      - label: New window?
+        name: blank
+        required: false
+        type: boolean
+      - label: Is this a link?
+        name: link
+        required: false
+        type: boolean
+      label: CTAs
+      list:
+        collapsible:
+          collapsed: true
+      name: ctas
+      required: false
+      type: object
+    - fields:
+      - description: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+        label: Image
+        name: src
+        options:
+          media: images
+        required: false
+        type: image
+      - description: Image for mobile
+        label: Image (Mobile)
+        name: src_mobile
+        options:
+          media: images
+        required: false
+        type: image
+      - description: For an image that conveys information (leave blank if decorative image)
+        label: Text alternative
+        name: alt
+        required: false
+        type: string
+      - label: Credit
+        name: credit
+        options:
+          media: false
+          preserve:
+          - hugo-shortcodes
+        required: false
+        type: rich-text
+      - label: Is background?
+        name: background
+        required: false
+        type: boolean
+      - label: Darken?
+        name: darken
+        required: false
+        type: boolean
+      label: Image
+      name: image
+      required: false
+      type: object
+    - fields:
+      - description: MP4 video file
+        label: MP4
+        name: mp4
+        options:
+          extensions:
+          - mp4
+          media: videos
+        required: false
+        type: file
+      - description: WEBM video file
+        label: WEBM
+        name: webm
+        options:
+          extensions:
+          - webm
+          media: videos
+        required: false
+        type: file
+      - description: MP4 video file for mobile
+        label: MP4 (Mobile)
+        name: mp4_mobile
+        options:
+          extensions:
+          - mp4
+          media: videos
+        required: false
+        type: file
+      - description: WEBM video file for mobile
+        label: WEBM (Mobile)
+        name: webm_mobile
+        options:
+          extensions:
+          - webm
+          media: videos
+        required: false
+        type: file
+      - default: true
+        label: Controls
+        name: controls
+        required: false
+        type: boolean
+      - default: false
+        label: Autoplay
+        name: autoplay
+        required: false
+        type: boolean
+      - default: false
+        label: Loop
+        name: loop
+        required: false
+        type: boolean
+      - description: Name of the video, read out by screen readers and shown by search engines. 60 characters at most.
+        label: Title
+        name: title
+        pattern:
+          message: 60 characters at most
+          regex: ^.{0,60}$
+        required: false
+        type: string
+      - description: What the video is about, for search engines.
+        label: Description
+        name: description
+        required: false
+        type: text
+      - label: Legend
+        name: legend
+        required: false
+        type: string
+      - label: Transcription
+        name: transcription
+        required: false
+        type: text
+      - label: Is background?
+        name: background
+        required: false
+        type: boolean
+      - label: Darken?
+        name: darken
+        required: false
+        type: boolean
+      - description: Cover image of the video, also its thumbnail in search results.
+        label: Poster
+        name: poster
+        options:
+          media: images
+        required: false
+        type: image
+      label: Video
+      name: video
+      required: false
+      type: object
+    - description: Set the layout, grid, alignment and theme of this block
+      fields:
+      - label: Theme
+        name: theme
+        options:
+          values:
+          - label: Light
+            value: light
+          - label: Dark
+            value: dark
+          - label: Accent
+            value: accent
+        required: false
+        type: select
+      - description: Text alignment
+        label: Alignment
+        name: align
+        options:
+          values:
+          - label: Start
+            value: start
+          - label: Center
+            value: center
+          - label: End
+            value: end
+        required: false
+        type: select
+      - description: Vertical text alignment
+        label: Vertical alignment
+        name: vertical_align
+        options:
+          values:
+          - label: Start
+            value: start
+          - label: Center
+            value: center
+          - label: End
+            value: end
+        required: false
+        type: select
+      - label: Darken?
+        name: darken
+        required: false
+        type: boolean
+      label: Layout & appearance
+      name: ui
+      required: false
+      type: object
+    label: Hero
+    name: hero
+    required: false
+    type: object
+  - blockKey: type
+    blocks:
+    - component: audio
+      name: audio
+    - component: alert
+      name: alert
+    - component: chart
+      name: chart
+    - component: comparison
+      name: comparison
+    - component: cta
+      name: cta
+    - component: datas
+      name: datas
+    - component: editorial
+      name: editorial
+    - component: embed
+      name: embed
+    - component: faq
+      name: faq
+    - component: figure
+      name: figure
+    - component: form
+      name: form
+    - component: gallery
+      name: gallery
+    - component: images
+      name: images
+    - component: informations
+      name: informations
+    - component: instagram
+      name: instagram
+    - component: latest
+      name: latest
+    - component: logos
+      name: logos
+    - component: map
+      name: map
+    - component: newsletter
+      name: newsletter
+    - component: paragraph
+      name: paragraph
+    - component: paragraph-list
+      name: paragraph-list
+    - component: pushes
+      name: pushes
+    - component: quote
+      name: quote
+    - component: search
+      name: search
+    - component: selected-expertises
+      name: selected-expertises
+    - component: selected-pages
+      name: selected-pages
+    - component: selected-persons
+      name: selected-persons
+    - component: selected-persons_statutes
+      name: selected-persons_statutes
+    - component: selected-posts
+      name: selected-posts
+    - component: selected-posts_categories
+      name: selected-posts_categories
+    - component: selected-posts_tags
+      name: selected-posts_tags
+    - component: selected-projects
+      name: selected-projects
+    - component: selected-publications
+      name: selected-publications
+    - component: selected-services
+      name: selected-services
+    - component: testimonials
+      name: testimonials
+    - component: timeline
+      name: timeline
+    - component: title
+      name: title
+    - component: video
+      name: video
+    label: Blocks
+    list: true
+    name: blocks
+    required: false
+    type: block
+  - description: Optional. Overrides the title, description and image of the page in search results and link previews, without changing the page itself.
+    fields:
+    - description: 'Title of the browser tab, search results and link previews, followed by the site name: about 60 characters in all. Leave empty to use the page title.'
+      label: SEO title
+      name: title
+      required: false
+      type: string
+    - description: Text shown under the title in search results and link previews, about 150 to 160 characters. Leave empty to use the page description.
+      label: SEO description
+      name: description
+      required: false
+      type: text
+    - description: Image of the previews on social networks and messaging apps, cropped to 1200 × 630 px. Leave empty to use the featured image.
+      label: Sharing image
+      name: image
+      options:
+        media: images
+      required: false
+      type: image
+    label: SEO – Search engine optimization
+    name: seo
+    required: false
+    type: object
+  - description: Asks search engines not to index this page or follow its links, and leaves it out of the sitemap and the site search. The page stays online.
+    label: Do not index
+    name: noIndex
+    required: false
+    type: boolean
+  i18n:
+    path:
+      default: explicit
+      position: suffix
+      separator: .
+      type: filename
+    scheme: files
+  icon: Hierarchy
+  label: Index
+  name: indexes
+  operations:
+    create: false
   path: content
   type: collection
   view:
@@ -574,7 +982,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -664,17 +1072,6 @@ content:
       label: '{title}'
       search: title
       value: '{title}'
-    required: false
-    type: reference
-  - label: Expertises
-    name: persons_expertises
-    options:
-      collection: expertises
-      image: '{image.src}'
-      label: '{title}'
-      multiple: true
-      search: title
-      value: '{slug}'
     required: false
     type: reference
   - description: The languages this person works in, published in the structured data.
@@ -1314,7 +1711,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -1400,7 +1797,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -1524,7 +1921,7 @@ content:
       label: '{title}'
       multiple: true
       search: title
-      value: '{slug}'
+      value: '{title}'
     required: false
     type: reference
   - label: Body
@@ -1595,7 +1992,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -1624,6 +2021,7 @@ content:
   view:
     fields:
     - title
+    - date
     - draft
     sort:
     - title
@@ -2050,7 +2448,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -2506,7 +2904,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -2895,7 +3293,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -2924,6 +3322,7 @@ content:
   view:
     fields:
     - title
+    - date
     - draft
     sort:
     - date
@@ -2974,28 +3373,6 @@ content:
     name: press
     required: false
     type: object
-  - label: Expertises
-    name: publications_expertises
-    options:
-      collection: expertises
-      image: '{image.src}'
-      label: '{title}'
-      multiple: true
-      search: title
-      value: '{slug}'
-    required: false
-    type: reference
-  - label: Persons
-    name: publications_persons
-    options:
-      collection: persons
-      image: '{image.src}'
-      label: '{title}'
-      multiple: true
-      search: title
-      value: '{slug}'
-    required: false
-    type: reference
   - description: Displayed in search results, and in SMS/Messages/Social networks preview
     fields:
     - description: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
@@ -3118,7 +3495,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -3147,6 +3524,7 @@ content:
   view:
     fields:
     - title
+    - date
     - draft
 - description: All services
   exclude:
@@ -3173,17 +3551,6 @@ content:
     name: description
     required: false
     type: text
-  - label: nolabel
-    name: services_persons
-    options:
-      collection: persons
-      image: '{image.src}'
-      label: '{title}'
-      multiple: true
-      search: title
-      value: '{slug}'
-    required: false
-    type: reference
   - description: Displayed in search results, and in SMS/Messages/Social networks preview
     fields:
     - description: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
@@ -3276,7 +3643,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
+  - description: Leave empty to generate it from the title. Mind the SEO impact.
     label: Slug
     name: slug
     pattern:
@@ -9762,17 +10129,6 @@ components:
         value: '{title}'
       required: false
       type: reference
-    - label: Expertises
-      name: persons_expertises
-      options:
-        collection: expertises
-        image: '{image.src}'
-        label: '{title}'
-        multiple: true
-        search: title
-        value: '{slug}'
-      required: false
-      type: reference
     - description: Items to display
       label: Limit
       name: limit
@@ -10442,7 +10798,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - description: Items to display
@@ -11666,18 +12022,6 @@ components:
       name: section
       required: false
       type: string
-    - default: selection
-      description: How the items to display are chosen
-      label: Source
-      name: source
-      options:
-        values:
-        - label: Manual selection
-          value: selection
-        - label: Filter by taxonomy
-          value: taxonomies
-      required: true
-      type: select
     - label: Publications
       name: items
       options:
@@ -11687,29 +12031,7 @@ components:
         multiple: true
         search: title
         value: '{slug}'
-      required: false
-      type: reference
-    - label: Expertises
-      name: publications_expertises
-      options:
-        collection: expertises
-        image: '{image.src}'
-        label: '{title}'
-        multiple: true
-        search: title
-        value: '{slug}'
-      required: false
-      type: reference
-    - label: Persons
-      name: publications_persons
-      options:
-        collection: persons
-        image: '{image.src}'
-        label: '{title}'
-        multiple: true
-        search: title
-        value: '{slug}'
-      required: false
+      required: true
       type: reference
     - description: Items to display
       label: Limit
@@ -12008,18 +12330,6 @@ components:
       name: section
       required: false
       type: string
-    - default: selection
-      description: How the items to display are chosen
-      label: Source
-      name: source
-      options:
-        values:
-        - label: Manual selection
-          value: selection
-        - label: Filter by taxonomy
-          value: taxonomies
-      required: true
-      type: select
     - label: Services
       name: items
       options:
@@ -12029,18 +12339,7 @@ components:
         multiple: true
         search: title
         value: '{slug}'
-      required: false
-      type: reference
-    - label: nolabel
-      name: services_persons
-      options:
-        collection: persons
-        image: '{image.src}'
-        label: '{title}'
-        multiple: true
-        search: title
-        value: '{slug}'
-      required: false
+      required: true
       type: reference
     - description: Items to display
       label: Limit
