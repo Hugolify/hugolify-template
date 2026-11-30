@@ -496,7 +496,7 @@ content:
     name: description
     required: false
     type: text
-  - description: Icon name (e.g. phone). See https://lucide.dev/ or https://icons.getbootstrap.com/
+  - description: Icon name (e.g. phone). See https://lucide.dev/ or the icon library you use
     label: Icon
     name: icon
     required: false
@@ -652,7 +652,7 @@ content:
       image: '{image.src}'
       label: '{title}'
       search: title
-      value: '{slug}'
+      value: '{title}'
     required: false
     type: reference
   - label: Expertises
@@ -1472,7 +1472,7 @@ content:
       label: '{title}'
       multiple: true
       search: title
-      value: '{slug}'
+      value: '{title}'
     required: false
     type: reference
   - label: Categories
@@ -1483,7 +1483,7 @@ content:
       label: '{title}'
       multiple: true
       search: title
-      value: '{slug}'
+      value: '{title}'
     required: false
     type: reference
   - label: Tags
@@ -1494,7 +1494,7 @@ content:
       label: '{title}'
       multiple: true
       search: title
-      value: '{slug}'
+      value: '{title}'
     required: false
     type: reference
   - label: Expertises
@@ -2878,7 +2878,7 @@ content:
     name: noIndex
     required: false
     type: boolean
-  filename: /{year}/{primary}.md
+  filename: /{year}/{year}-{month}-{day}-{primary}.md
   i18n:
     path:
       default: explicit
@@ -3263,9 +3263,6 @@ content:
   subfolders: false
   type: collection
   view:
-    node:
-      filename: _index.md
-      hideDirs: nodes
     sort:
     - weight
     - title
@@ -4855,7 +4852,7 @@ content:
         image: '{image.src}'
         label: '{title}'
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - default: true
@@ -5370,7 +5367,7 @@ components:
         required: false
         type: object
       - fields:
-        - description: Icon name (e.g. phone). See https://lucide.dev/ or https://icons.getbootstrap.com/
+        - description: Icon name (e.g. phone). See https://lucide.dev/ or the icon library you use
           label: Icon
           name: icon
           required: false
@@ -7035,7 +7032,7 @@ components:
       required: false
       type: object
     - fields:
-      - description: Icon name (e.g. phone). See https://lucide.dev/ or https://icons.getbootstrap.com/
+      - description: Icon name (e.g. phone). See https://lucide.dev/ or the icon library you use
         label: Icon
         name: icon
         required: false
@@ -9718,7 +9715,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - label: Expertises
@@ -10037,7 +10034,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: true
       type: reference
     - description: Items to display
@@ -10368,7 +10365,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - label: Categories
@@ -10379,7 +10376,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - label: Tags
@@ -10390,7 +10387,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: false
       type: reference
     - label: Expertises
@@ -10709,7 +10706,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: true
       type: reference
     - description: Items to display
@@ -11017,7 +11014,7 @@ components:
         label: '{title}'
         multiple: true
         search: title
-        value: '{slug}'
+        value: '{title}'
       required: true
       type: reference
     - description: Items to display
