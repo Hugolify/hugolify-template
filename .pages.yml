@@ -445,7 +445,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -982,7 +982,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -1711,7 +1711,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -1797,7 +1797,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -1992,7 +1992,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -2448,7 +2448,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -2904,7 +2904,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -3293,7 +3293,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -3495,7 +3495,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
@@ -3643,7 +3643,7 @@ content:
     name: seo
     required: false
     type: object
-  - description: Leave empty to generate it from the title. Mind the SEO impact.
+  - description: Leave empty to generate it from the title. **Mind the SEO impact.**
     label: Slug
     name: slug
     pattern:
