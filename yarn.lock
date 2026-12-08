@@ -222,24 +222,24 @@
     "@jsonjoy.com/codegen" "^1.0.0"
 
 "@uncinq/component-tokens@^1.0.0":
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.14.0.tgz#d3a2dceffab2d7ca839d5b8005692652686c8702"
-  integrity sha512-NjN6Iv9Nj3sLUjc08sm1pdR33/lW1UJTFxDHW9WEVVJppkv+e1+Ylb9aS7FS+B3xg3RuzWLXfa7NnPjAngA0Wg==
+  version "1.16.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.16.0.tgz#65a0521b118a6d881379113ea3c9d1b472034b80"
+  integrity sha512-VaM118MsP3smLEZbo0EuvaMrVEpUE1NxJMw6H4rhEt54QdmiyqCG4xCnqGfRDA21OR0vPKCcDEVyrfo1sDwz6w==
 
 "@uncinq/css-base@^1.0.0":
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/css-base/-/css-base-1.14.0.tgz#41123ff43c6fefd4812bfa384d60d18b83dcf6fa"
-  integrity sha512-wg4PNeaRDL3Mli515U52fpVK25kHj3VHAXbiV9/+VOyqUoDv07FteMq7TsIBHHPEYQ+aOZE7jOI4U/zYW3JdBQ==
+  version "1.15.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/css-base/-/css-base-1.15.0.tgz#0a411b06b4f5756c3eed4146872c53b743c58a79"
+  integrity sha512-bMUr/KAg11Mm7VkYhz6+5ZLY8L157YiNXtqemqAB/2yyyBnA+ndV/q6lJDDFHiEf7pZdFwC5E+C2wQ4JLKS6Hw==
 
 "@uncinq/css-components@^1.0.0":
-  version "1.30.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/css-components/-/css-components-1.30.0.tgz#8a449458965a4143d77d359570955feafedbe9e4"
-  integrity sha512-V84dU0/UL3gjd0TpJ0HifqcikYh1L+QKa6cLVK0bFA3I4DFEx62CwZ+EGWfh5wgqsBxPLN6xC076VKBZ5xrrHQ==
+  version "1.32.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/css-components/-/css-components-1.32.0.tgz#848f1fbd93600fe64f1d2ecf8e2ca1ebeb709b8b"
+  integrity sha512-i3Pv8DgdQBGX0TGpk6v628p4nptUsXKdX9YRsGZLDnxQNUk6iG9PcdVu/mor4IKW8gBBbVNB3BJ5DPw8hI2dSQ==
 
 "@uncinq/design-tokens@^1.0.0":
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/design-tokens/-/design-tokens-1.10.0.tgz#53922577828340e1ba3bd81ed71398245d207686"
-  integrity sha512-I+z6CvrfjzxUIndV6G7D570cgMbN+etwzmh78Of6N2cSV//6x6mHibyXI0KQ4KnnpjJl6SVN1ecpW9KabLvH9A==
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/design-tokens/-/design-tokens-1.11.0.tgz#1e27686576345ce133d757b32c20496c8fa79b9f"
+  integrity sha512-Zcb3kzQTrOJL78jpHy/G9AkKZJCjjpZWFJRcojriGuTh/nPdbP/SPflBLnEa6gC9Y3A5X9pDKER2zH/BakjSXA==
 
 "@zip.js/zip.js@^2.7.44":
   version "2.24.0"
