@@ -10,6 +10,8 @@ github.com/hugolify/hugolify-example-site/v2 v2.3.0 h1:CLXwM9JbN1yfTQtGQjE9cAtS8
 github.com/hugolify/hugolify-example-site/v2 v2.3.0/go.mod h1:nT68VCH72KgipiP2kq7vlqH9jLkRmGm1xO5CYau5GhA=
 github.com/hugolify/hugolify-theme-6/v2 v2.0.0 h1:nmrVAdbmpaRc0ajxmZ2H2lrYTTxNIw5PAUp0IlK/jCw=
 github.com/hugolify/hugolify-theme-6/v2 v2.0.0/go.mod h1:kOYSs8hFtG8d++sMcpJAN1nICeLBZdJM5jV2SGcIPEQ=
+github.com/hugolify/hugolify-theme-6/v2 v2.0.1 h1:xTvTgcTwrmLCp9YEasmTMkV+mJiM+Q9tuCECjHDDegQ=
+github.com/hugolify/hugolify-theme-6/v2 v2.0.1/go.mod h1:kOYSs8hFtG8d++sMcpJAN1nICeLBZdJM5jV2SGcIPEQ=
 github.com/hugolify/hugolify-theme-design-system v0.0.0-20261208094620-cae373fecaea h1:upJaZ0CaVp568DAO1LqTQ33p1ePkG160uHF9sCTgyDM=
 github.com/hugolify/hugolify-theme-design-system v0.0.0-20261208094620-cae373fecaea/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 h1:WcT7LBsm6QrSCSFBpmE4GfVjDSkEg/GY7AywAQJihfA=
