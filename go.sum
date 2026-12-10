@@ -4,8 +4,8 @@ github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03 h1:TyZM0MK9+09/
 github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03/go.mod h1:CJ8UtS8LPLOSmpvwRkQJkwqOwwXaDfH5S7iG83GKAlY=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-65 h1:XUTfI7YVtiCT9uYUyM8rrZ5VkX8NxIHBBy/lMLJd720=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-65/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
-github.com/hugolify/hugolify-theme-design-system v0.0.0-20261208145746-d43a927a4adc h1:SP0c6kIEvkWSOtl+kC4QBuk+J+4Q4QZwffryc7PTxsw=
-github.com/hugolify/hugolify-theme-design-system v0.0.0-20261208145746-d43a927a4adc/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
+github.com/hugolify/hugolify-theme-design-system v0.0.0-20261210100408-741727341736 h1:0QPZJPJxFxBSoGJSVxccuC1J7eBBCDzWOzHjaew7xac=
+github.com/hugolify/hugolify-theme-design-system v0.0.0-20261210100408-741727341736/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
 github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 h1:gacYtCz4lJIhjvK6f5gFKWhCpJy4JrCzkriD6LA0iyg=
@@ -14,8 +14,8 @@ github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 h1:0G+Ie3TdvgcU9o18
 github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0/go.mod h1:GGa+ioNHu0t+kINKvqekEtM9nGvycQwQlsRzM1JyCeg=
 github.com/hugolify/hugolify-theme/v2 v2.88.0 h1:cxBU2IHRw1ABUtHV9qLeeIotlq5C8Tpq9K8wBVYMfT0=
 github.com/hugolify/hugolify-theme/v2 v2.88.0/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
-github.com/lucide-icons/lucide v0.265.1-0.20261209135912-c7977adf0759 h1:StVI04EdjwwBIbyzi47KmyL0BztNxRtY0G3yffm0rfA=
-github.com/lucide-icons/lucide v0.265.1-0.20261209135912-c7977adf0759/go.mod h1:0HX/9u6n25zuV2HgBIuqfMfDktGNXmsvYqL1cOK4aWc=
+github.com/lucide-icons/lucide v0.265.1-0.20261210160555-a0a9aa6f81ba h1:0RPt3IxOf+EsvYFJeOna25CtlvTmcgbqNj0ZqP+3wOY=
+github.com/lucide-icons/lucide v0.265.1-0.20261210160555-a0a9aa6f81ba/go.mod h1:0HX/9u6n25zuV2HgBIuqfMfDktGNXmsvYqL1cOK4aWc=
 github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pvpfFXOFmdWM=
 github.com/midzer/tobii v3.2.1+incompatible/go.mod h1:ByXFkVm8ja2+TXT7L+lfkdEIeHW4IdWdsQO8zJ5mEqA=
 github.com/orestbida/cookieconsent v3.3.1+incompatible h1:AruYyQlZQV0WHjt/3SoRbnhPVfwwx9qzXVK6Y5oqiIU=
