@@ -10,7 +10,7 @@ require (
 	github.com/hugolify/hugolify-admin v1.1.1 // indirect
 	github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934 // indirect
 	github.com/hugolify/hugolify-example-site/v2 v2.3.0 // indirect
-	github.com/hugolify/hugolify-theme-bootstrap v1.40.0 // indirect
+	github.com/hugolify/hugolify-theme-bootstrap v1.40.1 // indirect
 	github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.88.0 // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect

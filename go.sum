@@ -12,8 +12,8 @@ github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934 h
 github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934/go.mod h1:VyA7LpjRRbNeKJ9XJKwHj+up3SZgTLGVHBSYVAgz5Jg=
 github.com/hugolify/hugolify-example-site/v2 v2.3.0 h1:CLXwM9JbN1yfTQtGQjE9cAtS8HSF2gNEloCXw6+MFEQ=
 github.com/hugolify/hugolify-example-site/v2 v2.3.0/go.mod h1:nT68VCH72KgipiP2kq7vlqH9jLkRmGm1xO5CYau5GhA=
-github.com/hugolify/hugolify-theme-bootstrap v1.40.0 h1:rpN+komrQovWWueYQx4RGL+CWnX4kO2Lfc0heGuqm8M=
-github.com/hugolify/hugolify-theme-bootstrap v1.40.0/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
+github.com/hugolify/hugolify-theme-bootstrap v1.40.1 h1:1FtdjZlCB6tzzMmGYKl9ATxV+M0zlgodD57vRpUfCpk=
+github.com/hugolify/hugolify-theme-bootstrap v1.40.1/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 h1:WcT7LBsm6QrSCSFBpmE4GfVjDSkEg/GY7AywAQJihfA=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0/go.mod h1:L+idmDTe/Y+zi2lxe7BakjDgywPvNJ5NISKvEb/DwrU=
 github.com/hugolify/hugolify-theme/v2 v2.88.0 h1:cxBU2IHRw1ABUtHV9qLeeIotlq5C8Tpq9K8wBVYMfT0=
@@ -22,5 +22,6 @@ github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pv
 github.com/midzer/tobii v3.2.1+incompatible/go.mod h1:ByXFkVm8ja2+TXT7L+lfkdEIeHW4IdWdsQO8zJ5mEqA=
 github.com/orestbida/cookieconsent v3.3.1+incompatible h1:AruYyQlZQV0WHjt/3SoRbnhPVfwwx9qzXVK6Y5oqiIU=
 github.com/orestbida/cookieconsent v3.3.1+incompatible/go.mod h1:8N46VI/40AwvzASJDpiwfbu6zylSzKSDZRUVNmVXLxw=
+github.com/twbs/bootstrap v5.3.8+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=
 github.com/twbs/bootstrap v5.3.9+incompatible h1:POTO16RUeCCSft8198pwj2CRO2SnXLNG6GgHT7DgNyI=
 github.com/twbs/bootstrap v5.3.9+incompatible/go.mod h1:fZTSrkpSf0/HkL0IIJzvVspTt1r9zuf7XlZau8kpcY0=
