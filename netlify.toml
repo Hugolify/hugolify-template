@@ -1,24 +1,29 @@
 [build]
-  command = "yarn build"
   publish = "public"
+  command = """\
+  curl -sfLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+  git config --global core.quotepath false && \
+  yarn build"
+  """
 
 [build.environment]
+  DART_SASS_VERSION = "1.109.0"
+  GO_VERSION = "1.27.5"
   HUGO_VERSION = "0.172.0"
-  GO_VERSION = "1.24.2"
-  NODE_VERSION = "24"
+  NODE_VERSION = "26.15.0"
+
+  # Processed images and assets live in :cacheDir, which Netlify keeps between builds
+  HUGO_CACHES_IMAGES_DIR = ":cacheDir/:project"
+  HUGO_CACHES_ASSETS_DIR = ":cacheDir/:project"
 
 [context.production.environment]
-  HUGO_ENV = "production"
   HUGO_ENABLEGITINFO = "true"
 
 [context.deploy-preview]
-  command = "hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
+  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL yarn build:search"
 
 [context.branch-deploy]
-  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
-
-[context.branch-deploy.environment]
-  HUGO_ENV = "staging"
-
-[[plugins]]
-  package = "netlify-plugin-hugo-cache-resources"
+  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL yarn build:search"
