@@ -10,7 +10,12 @@ build:
     enable: true
 enableRobotsTXT: true
 imaging:
-  quality: 75
+  avif:
+    quality: 75
+  jpeg:
+    quality: 75
+  webp:
+    quality: 75
 markup:
   tableOfContents:
     ordered: true
