@@ -6,7 +6,7 @@
   rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
   export PATH="${HOME}/.local/dart-sass:${PATH}" && \
   git config --global core.quotepath false && \
-  yarn build"
+  yarn build
   """
 
 [build.environment]
@@ -22,8 +22,23 @@
 [context.production.environment]
   HUGO_ENABLEGITINFO = "true"
 
+# $HEAD is the Git branch being built: the CMS commits to it instead of main
 [context.deploy-preview]
-  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL yarn build:search"
+  command = """\
+  curl -sfLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+  git config --global core.quotepath false && \
+  HUGO_BASEURL=$DEPLOY_PRIME_URL HUGO_PARAMS_ADMIN_BRANCH=$HEAD yarn build
+  """
 
 [context.branch-deploy]
-  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL yarn build:search"
+  command = """\
+  curl -sfLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+  export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+  git config --global core.quotepath false && \
+  HUGO_BASEURL=$DEPLOY_PRIME_URL HUGO_PARAMS_ADMIN_BRANCH=$HEAD yarn build
+  """
