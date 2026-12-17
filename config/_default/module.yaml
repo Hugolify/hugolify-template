@@ -19,6 +19,14 @@ imports:
   - path: github.com/hugolify/hugolify-theme-publications-persons/v2
   - path: github.com/hugolify/hugolify-theme-places/v2
   - path: github.com/hugolify/hugolify-theme-expertises/v2
+  - path: github.com/hugolify/hugolify-theme-jobs-categories/v2
+  - path: github.com/hugolify/hugolify-theme-jobs-places/v2
+  - path: github.com/hugolify/hugolify-theme-jobs/v2
+  - path: github.com/hugolify/hugolify-theme-services-categories/v2
+  - path: github.com/hugolify/hugolify-theme-services/v2
+  - path: github.com/hugolify/hugolify-theme-projects-tags/v2
+  - path: github.com/hugolify/hugolify-theme-projects-types/v2
+  - path: github.com/hugolify/hugolify-theme-projects/v2
 
   # Core theme
   - path: github.com/hugolify/hugolify-theme/v2

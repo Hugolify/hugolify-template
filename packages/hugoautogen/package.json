@@ -1,8 +1,11 @@
 {
-  "dependencies": {},
+  "dependencies": {
+    "prettier-plugin-go-template": "^0.0.15"
+  },
   "devDependencies": {
     "style-dictionary": "^5.0.0"
   },
   "name": "hugolify-template",
+  "private": true,
   "version": "0.1.0"
 }
