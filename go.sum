@@ -8,10 +8,8 @@ github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934 h
 github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934/go.mod h1:VyA7LpjRRbNeKJ9XJKwHj+up3SZgTLGVHBSYVAgz5Jg=
 github.com/hugolify/hugolify-example-site/v2 v2.3.0 h1:CLXwM9JbN1yfTQtGQjE9cAtS8HSF2gNEloCXw6+MFEQ=
 github.com/hugolify/hugolify-example-site/v2 v2.3.0/go.mod h1:nT68VCH72KgipiP2kq7vlqH9jLkRmGm1xO5CYau5GhA=
-github.com/hugolify/hugolify-theme-7 v0.0.0-20261217141210-f1fc304d2003 h1:TEUL1ARVsu6v0DivDaTtJ4eFqaIzwuaDT0BU3xtvjdc=
-github.com/hugolify/hugolify-theme-7 v0.0.0-20261217141210-f1fc304d2003/go.mod h1:rMqUzNLoCrY9d37VNTIDrc8Pt/a9TQKbQjcrGaP7YYc=
-github.com/hugolify/hugolify-theme-design-system v0.0.0-20261214111338-e607a52ba6a7 h1:zOoBc+zEXRScVAOnqNSMjDV/nuVxmfqVt35xqlZ6KqU=
-github.com/hugolify/hugolify-theme-design-system v0.0.0-20261214111338-e607a52ba6a7/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
+github.com/hugolify/hugolify-theme-7/v2 v2.0.0-20261217144311-e5e9ece3f089 h1:QIZq0DP4M4+jQp0da36B5rSmyDpq6HBbqYOdqUXrErk=
+github.com/hugolify/hugolify-theme-7/v2 v2.0.0-20261217144311-e5e9ece3f089/go.mod h1:yj/eO5aHwm5DJqmVGvdwiTdr0g/JMt2I7g7A9CBV6C8=
 github.com/hugolify/hugolify-theme-design-system v1.52.9-0.20261217140945-84b0085715a4 h1:10Jj9J/uAKqc+al5rew62BjJpc7r+0/UL1TZRVQMA/Y=
 github.com/hugolify/hugolify-theme-design-system v1.52.9-0.20261217140945-84b0085715a4/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 h1:WcT7LBsm6QrSCSFBpmE4GfVjDSkEg/GY7AywAQJihfA=
