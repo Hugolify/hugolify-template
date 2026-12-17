@@ -18,6 +18,12 @@ github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0 h1:nP7Bj5ko113Z+gjR5A0Q
 github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0/go.mod h1:yJccPpJzQlZwC6y+QEwAek/qA3FwWgend9us2qoxYzo=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
+github.com/hugolify/hugolify-theme-jobs-categories/v2 v2.2.0 h1:OrAh3sl9hlN88Ih5tIQtvuEYk/M6eZRuAAP6k+G5OWs=
+github.com/hugolify/hugolify-theme-jobs-categories/v2 v2.2.0/go.mod h1:FLfOf1r515hrh8qp4XbfG7UEHotQRw6kbYUx+IBf7WU=
+github.com/hugolify/hugolify-theme-jobs-places/v2 v2.1.0 h1:PpjpZzNsl/mQFUQqEA4Sq2IoLYi/y2ShJNxGL2LOo9o=
+github.com/hugolify/hugolify-theme-jobs-places/v2 v2.1.0/go.mod h1:TVpaIuEwVvPSYcAHQSVxZ3CkC9OU+V5/85JaPMXgSyM=
+github.com/hugolify/hugolify-theme-jobs/v2 v2.8.0 h1:9/fLOa0oHtBfwzaobcty5OxFGNKZ66eugYIvmEvNB1o=
+github.com/hugolify/hugolify-theme-jobs/v2 v2.8.0/go.mod h1:ao52uIyWti5dd056hMhp0CqgrGFCQ2MVmYxk4OxaRno=
 github.com/hugolify/hugolify-theme-palettes v0.0.0-20261217141032-47270ce99536 h1:2PbbzMT8MNOCDAUtIQNf9g7ROuhAxbGk3XnbG9Q9NYE=
 github.com/hugolify/hugolify-theme-palettes v0.0.0-20261217141032-47270ce99536/go.mod h1:VzDQyCqOd9BnazovZtMm0VY4xln856fSh1srD45RM+k=
 github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 h1:jdMb+PfsYdJ5BbzlzXPd/c9l8E8DYJllM8RFtvAx25Y=
@@ -36,6 +42,12 @@ github.com/hugolify/hugolify-theme-posts-tags/v2 v2.4.0 h1:cJkgLvipWDg36vX8Leus+
 github.com/hugolify/hugolify-theme-posts-tags/v2 v2.4.0/go.mod h1:FYnmCa2AG/XFF0XfNjc2GV5xQ8GUsGTxGb4iH50am1s=
 github.com/hugolify/hugolify-theme-posts/v2 v2.9.2 h1:HQMEkgj7y4GXCA6bhg3+TmsCab5PoUVCfDsopafYjgU=
 github.com/hugolify/hugolify-theme-posts/v2 v2.9.2/go.mod h1:dHhV8ouOmfrMz7Kz+LFhc8vCBb8sugI5d9wDzhO1n2M=
+github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0 h1:4GtHbywLatFb9it5TFA63UnGObCJuh45mdNKeGfzwQY=
+github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0/go.mod h1:OwsmDhQ4WhmNDFhKkS9xBgaTmTYe2tPwEhwA3ALeLbo=
+github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 h1:ZqsRuYmltGEoG43zgl8Hbgd86zRU8vx08fAwnPWZ8uU=
+github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0/go.mod h1:1w7OO5J4DIaGnBMK+SQagg2b2jfy+6C3fFJoUJ2ZHS8=
+github.com/hugolify/hugolify-theme-projects/v2 v2.4.0 h1:5+Ffm81wvy3KW6sQW4HlHcCnhfsqvotOUGs5VqXn+AY=
+github.com/hugolify/hugolify-theme-projects/v2 v2.4.0/go.mod h1:KHDKdhjysSyeZlev1c3iTBgALBB+FGzWUvTpBB/zHpE=
 github.com/hugolify/hugolify-theme-publications-categories/v2 v2.4.0 h1:92HP1FLn+alIjtJ3JG798upPVgVUGxg6lKnTU0xD/3I=
 github.com/hugolify/hugolify-theme-publications-categories/v2 v2.4.0/go.mod h1:8SwM1ttyjtRsmwx3HmJK9/iwCI0pdsnpQqdLoYtQss4=
 github.com/hugolify/hugolify-theme-publications-expertises/v2 v2.5.0 h1:+E6bJ3CMXBf3rIJ+Bcs9Rz6KpWL0nX8jOR53KBNnd6c=
@@ -44,6 +56,10 @@ github.com/hugolify/hugolify-theme-publications-persons/v2 v2.5.0 h1:OLiYR8SL6O4
 github.com/hugolify/hugolify-theme-publications-persons/v2 v2.5.0/go.mod h1:mpiWALp1H9syS0fiOXUu9IF/BGtq7mdnXtIKP7Met74=
 github.com/hugolify/hugolify-theme-publications/v2 v2.9.0 h1:tylSQpGYejNlX6zJrI1+HN2AWHHnajyZ9cC5Qosn32U=
 github.com/hugolify/hugolify-theme-publications/v2 v2.9.0/go.mod h1:t+crYpkK1B3U3Amz+Auy0CxPA0rq0dEWGGh/EPeVxQk=
+github.com/hugolify/hugolify-theme-services-categories/v2 v2.1.0 h1:lCH9ul3Ek7BYJ+8IPZu0awX4AYryTAlZwriwAfb1ybI=
+github.com/hugolify/hugolify-theme-services-categories/v2 v2.1.0/go.mod h1:Ti2T9B/HChMowaYtvnbCM7MZbVacz+SgdVWCPnNPb5Q=
+github.com/hugolify/hugolify-theme-services/v2 v2.3.0 h1:tki5cRASXxPetpM10VTZUq1qa1PSPVI2N7t/m0akTIg=
+github.com/hugolify/hugolify-theme-services/v2 v2.3.0/go.mod h1:Cn2tPqikg/6qV8wNvnU0ZJWt2YcgzfZXnP3uzsSxLWQ=
 github.com/hugolify/hugolify-theme/v2 v2.88.0 h1:cxBU2IHRw1ABUtHV9qLeeIotlq5C8Tpq9K8wBVYMfT0=
 github.com/hugolify/hugolify-theme/v2 v2.88.0/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
 github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pvpfFXOFmdWM=

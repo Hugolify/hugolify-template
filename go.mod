@@ -13,6 +13,9 @@ require (
 	github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
+	github.com/hugolify/hugolify-theme-jobs-categories/v2 v2.2.0 // indirect
+	github.com/hugolify/hugolify-theme-jobs-places/v2 v2.1.0 // indirect
+	github.com/hugolify/hugolify-theme-jobs/v2 v2.8.0 // indirect
 	github.com/hugolify/hugolify-theme-palettes v0.0.0-20261217141032-47270ce99536 // indirect
 	github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 // indirect
@@ -22,10 +25,15 @@ require (
 	github.com/hugolify/hugolify-theme-posts-expertises/v2 v2.6.1 // indirect
 	github.com/hugolify/hugolify-theme-posts-tags/v2 v2.4.0 // indirect
 	github.com/hugolify/hugolify-theme-posts/v2 v2.9.2 // indirect
+	github.com/hugolify/hugolify-theme-projects-tags/v2 v2.1.0 // indirect
+	github.com/hugolify/hugolify-theme-projects-types/v2 v2.1.0 // indirect
+	github.com/hugolify/hugolify-theme-projects/v2 v2.4.0 // indirect
 	github.com/hugolify/hugolify-theme-publications-categories/v2 v2.4.0 // indirect
 	github.com/hugolify/hugolify-theme-publications-expertises/v2 v2.5.0 // indirect
 	github.com/hugolify/hugolify-theme-publications-persons/v2 v2.5.0 // indirect
 	github.com/hugolify/hugolify-theme-publications/v2 v2.9.0 // indirect
+	github.com/hugolify/hugolify-theme-services-categories/v2 v2.1.0 // indirect
+	github.com/hugolify/hugolify-theme-services/v2 v2.3.0 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.88.0 // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
