@@ -8,9 +8,12 @@ require (
 	github.com/hugolify/hugolify-admin/v2 v2.0.0-65 // indirect
 	github.com/hugolify/hugolify-example-blocks v0.0.0-20261113130845-e2036736b934 // indirect
 	github.com/hugolify/hugolify-example-site/v2 v2.3.0 // indirect
-	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261214111338-e607a52ba6a7 // indirect
+	github.com/hugolify/hugolify-theme-7 v0.0.0-20261217141210-f1fc304d2003 // indirect
+	github.com/hugolify/hugolify-theme-design-system v1.52.9-0.20261217140945-84b0085715a4 // indirect
 	github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0 // indirect
+	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
+	github.com/hugolify/hugolify-theme-palettes v0.0.0-20261217141032-47270ce99536 // indirect
 	github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 // indirect
 	github.com/hugolify/hugolify-theme-places/v2 v2.10.0 // indirect
