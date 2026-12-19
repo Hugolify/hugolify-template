@@ -24,6 +24,8 @@ github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 h1:0G+Ie3TdvgcU9o18
 github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0/go.mod h1:GGa+ioNHu0t+kINKvqekEtM9nGvycQwQlsRzM1JyCeg=
 github.com/hugolify/hugolify-theme-palettes v1.0.0 h1:9EgRyxC1NkB2jnh07qB3xctppXL5RxFLOc1d2/MKYq8=
 github.com/hugolify/hugolify-theme-palettes v1.0.0/go.mod h1:VzDQyCqOd9BnazovZtMm0VY4xln856fSh1srD45RM+k=
+github.com/hugolify/hugolify-theme-palettes v1.1.0 h1:+RkJ00blfJmXRElk96Am/X/FbwWmPdbPeGO76qGXcms=
+github.com/hugolify/hugolify-theme-palettes v1.1.0/go.mod h1:VzDQyCqOd9BnazovZtMm0VY4xln856fSh1srD45RM+k=
 github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 h1:jdMb+PfsYdJ5BbzlzXPd/c9l8E8DYJllM8RFtvAx25Y=
 github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0/go.mod h1:giC/fyJ566sIpN3pRL7U/QUgLn7x2jbtUC43LcanwtM=
 github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 h1:QLPW0KPTpN7HjRiv3KuX7jdSDiEjnD8Jbf7zQfXcjfs=
