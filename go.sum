@@ -12,6 +12,8 @@ github.com/hugolify/hugolify-theme-5/v2 v2.3.0 h1:7h2Qfz+ZtKdZIfwWtvpsq2H2XgXPkj
 github.com/hugolify/hugolify-theme-5/v2 v2.3.0/go.mod h1:Ublg3DkaAsPa50f4K1LHTSNkbjaz8RrWaK2KXfjS1QY=
 github.com/hugolify/hugolify-theme-design-system v1.53.1 h1:Wo3eOtoseOF9nYPiElYHqQ4sucBmSsuRPCRcUn90dy0=
 github.com/hugolify/hugolify-theme-design-system v1.53.1/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
+github.com/hugolify/hugolify-theme-design-system v1.53.3 h1:vI9ng2T+vgxzGRy3AZ1YeVWIrdNR+cMjGfMDYgN24qw=
+github.com/hugolify/hugolify-theme-design-system v1.53.3/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 h1:WcT7LBsm6QrSCSFBpmE4GfVjDSkEg/GY7AywAQJihfA=
 github.com/hugolify/hugolify-theme-docs/v2 v2.7.0/go.mod h1:L+idmDTe/Y+zi2lxe7BakjDgywPvNJ5NISKvEb/DwrU=
 github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0 h1:nP7Bj5ko113Z+gjR5A0QtxergKOjZh8Q+vhMGAYkPuQ=
