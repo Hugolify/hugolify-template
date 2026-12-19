@@ -9,7 +9,7 @@ require (
 	github.com/hugolify/hugolify-example-blocks v0.0.0-20261217150925-98bc6cd01378 // indirect
 	github.com/hugolify/hugolify-example-site/v2 v2.5.1 // indirect
 	github.com/hugolify/hugolify-theme-7/v2 v2.1.0 // indirect
-	github.com/hugolify/hugolify-theme-design-system v1.53.1 // indirect
+	github.com/hugolify/hugolify-theme-design-system v1.53.3 // indirect
 	github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-expertises/v2 v2.10.0 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
