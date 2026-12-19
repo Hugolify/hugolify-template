@@ -18,7 +18,7 @@ require (
 	github.com/hugolify/hugolify-theme-jobs-categories/v2 v2.2.0 // indirect
 	github.com/hugolify/hugolify-theme-jobs-places/v2 v2.1.0 // indirect
 	github.com/hugolify/hugolify-theme-jobs/v2 v2.8.0 // indirect
-	github.com/hugolify/hugolify-theme-palettes v1.0.0 // indirect
+	github.com/hugolify/hugolify-theme-palettes v1.1.0 // indirect
 	github.com/hugolify/hugolify-theme-persons-places/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 // indirect
 	github.com/hugolify/hugolify-theme-places/v2 v2.10.0 // indirect
