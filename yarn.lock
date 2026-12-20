@@ -223,9 +223,9 @@
     "@jsonjoy.com/codegen" "^1.0.0"
 
 "@uncinq/component-tokens@^1.0.0":
-  version "1.16.0"
-  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.16.0.tgz#65a0521b118a6d881379113ea3c9d1b472034b80"
-  integrity sha512-VaM118MsP3smLEZbo0EuvaMrVEpUE1NxJMw6H4rhEt54QdmiyqCG4xCnqGfRDA21OR0vPKCcDEVyrfo1sDwz6w==
+  version "1.17.0"
+  resolved "https://registry.yarnpkg.com/@uncinq/component-tokens/-/component-tokens-1.17.0.tgz#6396482097bd49453cb6e82b6a40cc37c4c1142e"
+  integrity sha512-RyCkYXc98XGhzf1ZboZVW7TO7xhSFyx0LlQv3UjRsDb1fz/aaqPiLC7osRKxXUy53nqQ4yS38akzdZxXkGj3eg==
 
 "@uncinq/css-base@^1.0.0":
   version "1.15.0"
