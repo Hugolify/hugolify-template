@@ -12,5 +12,6 @@
     "postcss-import": "^16.0.0"
   },
   "name": "hugolify-template",
+  "private": true,
   "version": "0.1.0"
 }
